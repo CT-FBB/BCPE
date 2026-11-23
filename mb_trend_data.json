@@ -1,20 +1,20 @@
 {
   "kpi": {
-    "latest_date": "2026-11-09",
+    "latest_date": "2026-11-23",
     "baseline_date": "2025-12-29",
-    "latest_total": 3433985,
+    "latest_total": 3439313,
     "baseline_total": 3321991,
-    "net_growth_total": 111994,
-    "pct_growth_total": 3.37,
-    "latest_ftth": 3401319,
+    "net_growth_total": 117322,
+    "pct_growth_total": 3.53,
+    "latest_ftth": 3406844,
     "baseline_ftth": 3284469,
-    "net_growth_ftth": 116850,
-    "pct_growth_ftth": 3.56,
-    "latest_fttb": 32666,
+    "net_growth_ftth": 122375,
+    "pct_growth_ftth": 3.73,
+    "latest_fttb": 32469,
     "baseline_fttb": 37522,
-    "net_growth_fttb": -4856,
-    "pct_growth_fttb": -12.94,
-    "total_checkpoints": 28
+    "net_growth_fttb": -5053,
+    "pct_growth_fttb": -13.47,
+    "total_checkpoints": 30
   },
   "timeline": [
     {
@@ -743,6 +743,58 @@
         "FIBERHOME_1G_500": 292757,
         "FIBERHOME_1G_200": 179772,
         "FIBERHOME_1G_1G": 90277
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "total_active": 3437362,
+      "ftth": 3404798,
+      "fttb": 32564,
+      "fttb_estimated": false,
+      "delta_total": 3377,
+      "delta_ftth": 3479,
+      "delta_fttb": -102,
+      "by_region": {
+        "BMA": 1980694,
+        "Central": 735179,
+        "North": 556889,
+        "Northeast": 897986,
+        "South": 394993,
+        "Other": 2150
+      },
+      "top_speeds": {
+        "FIBERHOME_500_500": 1930531,
+        "FIBERHOME_200_200": 868158,
+        "FIBERHOME_300_300": 836385,
+        "FIBERHOME_1G_500": 385254,
+        "FIBERHOME_1G_200": 235198,
+        "FIBERHOME_1G_1G": 118975
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "total_active": 3439313,
+      "ftth": 3406844,
+      "fttb": 32469,
+      "fttb_estimated": false,
+      "delta_total": 1951,
+      "delta_ftth": 2046,
+      "delta_fttb": -95,
+      "by_region": {
+        "BMA": 1516888,
+        "Central": 559720,
+        "North": 421438,
+        "Northeast": 681332,
+        "South": 300236,
+        "Other": 1793
+      },
+      "top_speeds": {
+        "FIBERHOME_500_500": 1473803,
+        "FIBERHOME_200_200": 658233,
+        "FIBERHOME_300_300": 633525,
+        "FIBERHOME_1G_500": 292545,
+        "FIBERHOME_1G_200": 178069,
+        "FIBERHOME_1G_1G": 90545
       }
     }
   ]
