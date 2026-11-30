@@ -1,22 +1,22 @@
 {
     "baseline_date": "2026-01-05",
-    "latest_mb_date": "2026-11-23",
+    "latest_mb_date": "2026-11-30",
     "jan_active_baseline": 3125727,
-    "still_active_count": 2731664,
-    "still_active_pct": 87.39,
-    "suspended_due_count": 85865,
-    "suspended_due_pct": 2.75,
+    "still_active_count": 2727896,
+    "still_active_pct": 87.27,
+    "suspended_due_count": 83082,
+    "suspended_due_pct": 2.66,
     "suspended_breakdown": {
-        "Temp OverDue": 51486,
-        "Soft Suspend": 23740,
-        "Pre Suspend": 3644,
-        "Suspend by Customer": 6960,
-        "Bill Return": 35
+        "Soft Suspend": 21605,
+        "Suspend by Customer": 6690,
+        "Temp OverDue": 51212,
+        "Pre Suspend": 3538,
+        "Bill Return": 37
     },
-    "churn_count": 308198,
-    "churn_pct": 9.86,
-    "total_at_risk_or_lost": 394063,
-    "total_at_risk_or_lost_pct": 12.61,
+    "churn_count": 314749,
+    "churn_pct": 10.07,
+    "total_at_risk_or_lost": 397831,
+    "total_at_risk_or_lost_pct": 12.73,
     "jan_total": 3286617,
-    "latest_total": 3406877
+    "latest_total": 3409574
 }

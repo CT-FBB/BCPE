@@ -1,20 +1,20 @@
 {
   "kpi": {
-    "latest_date": "2026-11-23",
+    "latest_date": "2026-11-30",
     "baseline_date": "2025-12-29",
-    "latest_total": 3439313,
+    "latest_total": 3441924,
     "baseline_total": 3321991,
-    "net_growth_total": 117322,
-    "pct_growth_total": 3.53,
-    "latest_ftth": 3406844,
+    "net_growth_total": 119933,
+    "pct_growth_total": 3.61,
+    "latest_ftth": 3409541,
     "baseline_ftth": 3284469,
-    "net_growth_ftth": 122375,
-    "pct_growth_ftth": 3.73,
-    "latest_fttb": 32469,
+    "net_growth_ftth": 125072,
+    "pct_growth_ftth": 3.81,
+    "latest_fttb": 32383,
     "baseline_fttb": 37522,
-    "net_growth_fttb": -5053,
-    "pct_growth_fttb": -13.47,
-    "total_checkpoints": 30
+    "net_growth_fttb": -5139,
+    "pct_growth_fttb": -13.7,
+    "total_checkpoints": 31
   },
   "timeline": [
     {
@@ -795,6 +795,32 @@
         "FIBERHOME_1G_500": 292545,
         "FIBERHOME_1G_200": 178069,
         "FIBERHOME_1G_1G": 90545
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "total_active": 3441924,
+      "ftth": 3409541,
+      "fttb": 32383,
+      "fttb_estimated": false,
+      "delta_total": 2611,
+      "delta_ftth": 2697,
+      "delta_fttb": -86,
+      "by_region": {
+        "BMA": 1512489,
+        "Central": 560059,
+        "North": 423462,
+        "Northeast": 677780,
+        "South": 300450,
+        "Other": 1676
+      },
+      "top_speeds": {
+        "FIBERHOME_500_500": 1476160,
+        "FIBERHOME_200_200": 655782,
+        "FIBERHOME_300_300": 631279,
+        "FIBERHOME_1G_500": 291430,
+        "FIBERHOME_1G_200": 176973,
+        "FIBERHOME_1G_1G": 90297
       }
     }
   ]
