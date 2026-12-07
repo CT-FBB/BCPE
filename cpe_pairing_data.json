@@ -1,452 +1,452 @@
 {
-  "total_devices": 3601474,
-  "total_subscribers": 3293033,
+  "total_devices": 3609576,
+  "total_subscribers": 3301009,
   "device_roles": {
-    "HGW": 3293033,
-    "Mesh": 221022,
-    "AP": 87419
+    "HGW": 3301009,
+    "Mesh": 221466,
+    "AP": 87101
   },
   "household_devices_dist": {
-    "1_device": 2998983,
-    "2_devices": 282283,
-    "3_plus_devices": 11767
+    "1_device": 3006886,
+    "2_devices": 282316,
+    "3_plus_devices": 11807
   },
   "pairing_types_dist": {
-    "routing_ont_mesh": 105985,
-    "2-box": 69592,
-    "as_mesh": 118459,
+    "routing_ont_mesh": 105807,
+    "2-box": 69338,
+    "as_mesh": 118964,
     "other_pairing": 14
   },
   "top_hgw_models": [
     {
       "ProductClass": "T626ProV2",
       "Type": "HGW",
-      "TotalDevices": 1145182,
-      "Share": 33.48427614845241
+      "TotalDevices": 1156240,
+      "Share": 33.72309056386953
     },
     {
       "ProductClass": "T623L",
       "Type": "HGW",
-      "TotalDevices": 370703,
-      "Share": 10.839082015836569
+      "TotalDevices": 370285,
+      "Share": 10.799794670174384
     },
     {
       "ProductClass": "GN542VF",
       "Type": "HGW",
-      "TotalDevices": 344636,
-      "Share": 10.076902182096859
+      "TotalDevices": 343827,
+      "Share": 10.028116186348484
     },
     {
       "ProductClass": "T626Pro",
       "Type": "HGW",
-      "TotalDevices": 320150,
-      "Share": 9.360949621044549
+      "TotalDevices": 320243,
+      "Share": 9.34026127053663
     },
     {
       "ProductClass": "ST-244F",
       "Type": "HGW",
-      "TotalDevices": 159089,
-      "Share": 4.6516448985236805
+      "TotalDevices": 158365,
+      "Share": 4.618900260453884
     },
     {
       "ProductClass": "T625Pro",
       "Type": "HGW",
-      "TotalDevices": 146901,
-      "Share": 4.295276777388928
+      "TotalDevices": 147855,
+      "Share": 4.31236383045123
     },
     {
       "ProductClass": "T625LM",
       "Type": "HGW",
-      "TotalDevices": 138125,
-      "Share": 4.0386730170444425
+      "TotalDevices": 137919,
+      "Share": 4.022568781116656
     },
     {
       "ProductClass": "F688",
       "Type": "HGW",
-      "TotalDevices": 132468,
-      "Share": 3.8732665138232996
+      "TotalDevices": 132090,
+      "Share": 3.8525591854472485
     },
     {
       "ProductClass": "HG8247W5-6T",
       "Type": "HGW",
-      "TotalDevices": 113942,
-      "Share": 3.331579952275677
+      "TotalDevices": 113612,
+      "Share": 3.3136267255434384
     },
     {
       "ProductClass": "T623",
       "Type": "HGW",
-      "TotalDevices": 79848,
-      "Share": 2.334696565176215
+      "TotalDevices": 79759,
+      "Share": 2.32626442631605
     },
     {
       "ProductClass": "F6600P",
       "Type": "HGW",
-      "TotalDevices": 66035,
-      "Share": 1.9308146438409397
+      "TotalDevices": 66106,
+      "Share": 1.9280587289967128
     },
     {
       "ProductClass": "T628L",
       "Type": "HGW",
-      "TotalDevices": 62931,
-      "Share": 1.8400559756425257
+      "TotalDevices": 62828,
+      "Share": 1.8324520289445054
     },
     {
       "ProductClass": "HG8247H",
       "Type": "Type 1",
-      "TotalDevices": 59209,
-      "Share": 1.7312274437370816
+      "TotalDevices": 59013,
+      "Share": 1.7211830964554353
     },
     {
       "ProductClass": "T628",
       "Type": "HGW",
-      "TotalDevices": 55864,
-      "Share": 1.6334221134781592
+      "TotalDevices": 55715,
+      "Share": 1.6249930730350022
     },
     {
       "ProductClass": "T627Pro",
       "Type": "HGW",
-      "TotalDevices": 33165,
-      "Share": 0.9697201130155942
+      "TotalDevices": 33141,
+      "Share": 0.96659598731855
     },
     {
       "ProductClass": "F668",
       "Type": "Type 1",
-      "TotalDevices": 29726,
-      "Share": 0.8691662921604568
+      "TotalDevices": 29631,
+      "Share": 0.8642227361949233
     },
     {
       "ProductClass": "ST-244FV2",
       "Type": "HGW",
-      "TotalDevices": 27525,
-      "Share": 0.8048106772427026
+      "TotalDevices": 27448,
+      "Share": 0.8005529905530782
     },
     {
       "ProductClass": "F612C",
       "Type": "Type 5",
-      "TotalDevices": 23150,
-      "Share": 0.6768889074720641
+      "TotalDevices": 23057,
+      "Share": 0.6724843450591053
     },
     {
       "ProductClass": "HG8122",
       "Type": "Type 5",
-      "TotalDevices": 19001,
-      "Share": 0.555575210837006
+      "TotalDevices": 18949,
+      "Share": 0.5526697252255274
     },
     {
       "ProductClass": "H662GR",
       "Type": "Type 5",
-      "TotalDevices": 17170,
-      "Share": 0.50203812273414
+      "TotalDevices": 17078,
+      "Share": 0.49809982412800446
     },
     {
       "ProductClass": "HG6145F4",
       "Type": "HGW",
-      "TotalDevices": 11743,
-      "Share": 0.34335664969522456
+      "TotalDevices": 11821,
+      "Share": 0.3447732767898548
     },
     {
       "ProductClass": "GN2000-02GS-1VT",
       "Type": "Type 5",
-      "TotalDevices": 11307,
-      "Share": 0.3306083316106535
+      "TotalDevices": 11270,
+      "Share": 0.32870271799523426
     },
     {
       "ProductClass": "HT803G-UA",
       "Type": "Type 5",
-      "TotalDevices": 10544,
-      "Share": 0.3082987749626542
+      "TotalDevices": 10505,
+      "Share": 0.30639059916059763
     },
     {
       "ProductClass": "AN5506-04-CG",
       "Type": "Type 5",
-      "TotalDevices": 9266,
-      "Share": 0.2709309985587968
+      "TotalDevices": 9232,
+      "Share": 0.269262066773026
     },
     {
       "ProductClass": "HG8247W5",
       "Type": "HGW",
-      "TotalDevices": 7499,
-      "Share": 0.21926522320228978
+      "TotalDevices": 7468,
+      "Share": 0.21781294569551105
     },
     {
       "ProductClass": "T7281",
       "Type": "HGW",
-      "TotalDevices": 7181,
-      "Share": 0.20996713799381825
+      "TotalDevices": 7177,
+      "Share": 0.20932559068782575
     },
     {
       "ProductClass": "F6620",
       "Type": "HGW",
-      "TotalDevices": 4148,
-      "Share": 0.12128445737339619
+      "TotalDevices": 4138,
+      "Share": 0.12068960488591653
     },
     {
       "ProductClass": "T723",
       "Type": "HGW",
-      "TotalDevices": 2816,
-      "Share": 0.08233776083979838
+      "TotalDevices": 3086,
+      "Share": 0.09000679571723982
     },
     {
       "ProductClass": "AN5121-4G-B05",
       "Type": "HGW",
-      "TotalDevices": 2474,
-      "Share": 0.07233793335144219
+      "TotalDevices": 2508,
+      "Share": 0.07314875037551442
     },
     {
       "ProductClass": "T6825G",
       "Type": "HGW",
-      "TotalDevices": 2343,
-      "Share": 0.0685075900737385
+      "TotalDevices": 2336,
+      "Share": 0.0681321694087726
     },
     {
       "ProductClass": "AN5121-4G",
       "Type": "HGW",
-      "TotalDevices": 1961,
-      "Share": 0.05733819211890789
+      "TotalDevices": 1963,
+      "Share": 0.05725318859136156
     },
     {
       "ProductClass": "V163",
       "Type": "HGW",
-      "TotalDevices": 1338,
-      "Share": 0.03912213210356898
+      "TotalDevices": 1345,
+      "Share": 0.039228496513184566
     },
     {
       "ProductClass": "GN2000-04GS-2VT",
       "Type": "Type 5",
-      "TotalDevices": 1294,
-      "Share": 0.037835604590447124
+      "TotalDevices": 1285,
+      "Share": 0.03747852640850719
     },
     {
       "ProductClass": "HG6249A",
       "Type": "Type 5",
-      "TotalDevices": 803,
-      "Share": 0.023479127114473756
+      "TotalDevices": 798,
+      "Share": 0.023274602392209135
     },
     {
       "ProductClass": "F6600R",
       "Type": "HGW",
       "TotalDevices": 273,
-      "Share": 0.00798231843368784
+      "Share": 0.007962363976282071
     },
     {
       "ProductClass": "G6605",
       "Type": "HGW",
-      "TotalDevices": 130,
-      "Share": 0.0038011040160418285
+      "TotalDevices": 142,
+      "Share": 0.004141595914403129
     },
     {
       "ProductClass": "HG8141XR-10",
       "Type": "HGW",
       "TotalDevices": 60,
-      "Share": 0.0017543556997116133
+      "Share": 0.0017499701046773783
     },
     {
       "ProductClass": "H660RW",
       "Type": "Type 5",
       "TotalDevices": 30,
-      "Share": 0.0008771778498558066
+      "Share": 0.0008749850523386892
     },
     {
       "ProductClass": "V261a-20",
       "Type": "HGW",
-      "TotalDevices": 9,
-      "Share": 0.00026315335495674197
+      "TotalDevices": 8,
+      "Share": 0.0002333293472903171
     },
     {
       "ProductClass": "F6605P",
       "Type": "HGW",
       "TotalDevices": 7,
-      "Share": 0.00020467483163302155
+      "Share": 0.00020416317887902747
+    },
+    {
+      "ProductClass": "Air6",
+      "Type": "HGW",
+      "TotalDevices": 5,
+      "Share": 0.0001458308420564482
     },
     {
       "ProductClass": "ST-GPON",
       "Type": "HGW",
       "TotalDevices": 3,
-      "Share": 8.771778498558066e-05
+      "Share": 8.749850523386891e-05
     },
     {
       "ProductClass": "HG6246R",
       "Type": "Type 5",
       "TotalDevices": 2,
-      "Share": 5.8478523323720436e-05
+      "Share": 5.833233682257928e-05
     },
     {
       "ProductClass": "G8605",
       "Type": "HGW",
       "TotalDevices": 2,
-      "Share": 5.8478523323720436e-05
+      "Share": 5.833233682257928e-05
     },
     {
       "ProductClass": "F8648P",
       "Type": "HGW",
       "TotalDevices": 1,
-      "Share": 2.9239261661860218e-05
+      "Share": 2.916616841128964e-05
     },
     {
       "ProductClass": "V281s",
       "Type": "HGW",
       "TotalDevices": 1,
-      "Share": 2.9239261661860218e-05
+      "Share": 2.916616841128964e-05
     },
     {
       "ProductClass": "HG8045H",
       "Type": "Type 1",
       "TotalDevices": 1,
-      "Share": 2.9239261661860218e-05
+      "Share": 2.916616841128964e-05
     },
     {
       "ProductClass": "Air7",
       "Type": "HGW",
       "TotalDevices": 1,
-      "Share": 2.9239261661860218e-05
-    },
-    {
-      "ProductClass": "Air6",
-      "Type": "HGW",
-      "TotalDevices": 1,
-      "Share": 2.9239261661860218e-05
+      "Share": 2.916616841128964e-05
     },
     {
       "ProductClass": "F600G",
       "Type": "HGW",
       "TotalDevices": 1,
-      "Share": 2.9239261661860218e-05
+      "Share": 2.916616841128964e-05
     }
   ],
   "top_mesh_models": [
     {
       "ProductClass": "A625M",
       "Type": "Mesh",
-      "TotalDevices": 37488,
-      "Share": 39.76789332428103
+      "TotalDevices": 37444,
+      "Share": 39.78325541861453
     },
     {
       "ProductClass": "A623",
       "Type": "Mesh",
-      "TotalDevices": 23222,
-      "Share": 24.634283471416296
+      "TotalDevices": 23181,
+      "Share": 24.629196770080746
     },
     {
       "ProductClass": "ZXHN H3601P V9",
       "Type": "Mesh",
-      "TotalDevices": 11520,
-      "Share": 12.220607423594682
+      "TotalDevices": 11515,
+      "Share": 12.234381640458988
     },
     {
       "ProductClass": "RN510",
       "Type": "Mesh",
-      "TotalDevices": 10104,
-      "Share": 10.718491094444502
+      "TotalDevices": 10081,
+      "Share": 10.710794730131747
     },
     {
       "ProductClass": "A662",
       "Type": "Mesh",
-      "TotalDevices": 8235,
-      "Share": 8.735824837960262
+      "TotalDevices": 8212,
+      "Share": 8.725031874203145
     },
     {
       "ProductClass": "A6268",
       "Type": "Mesh",
-      "TotalDevices": 3345,
-      "Share": 3.5484315826323103
+      "TotalDevices": 3334,
+      "Share": 3.542286442838929
     },
     {
       "ProductClass": "A626M",
       "Type": "Mesh",
       "TotalDevices": 348,
-      "Share": 0.3691641825877561
+      "Share": 0.36974075648108795
     },
     {
       "ProductClass": "A5258",
       "Type": "Mesh",
       "TotalDevices": 3,
-      "Share": 0.0031824498498944486
+      "Share": 0.0031874203144921375
     },
     {
       "ProductClass": "K251a-21",
       "Type": "Mesh",
       "TotalDevices": 1,
-      "Share": 0.0010608166166314829
+      "Share": 0.0010624734381640458
     },
     {
       "ProductClass": "K153",
       "Type": "Mesh",
       "TotalDevices": 1,
-      "Share": 0.0010608166166314829
+      "Share": 0.0010624734381640458
     }
   ],
   "top_ap_models": [
     {
       "ProductClass": "WR6221-T",
       "Type": "AP",
-      "TotalDevices": 30172,
-      "Share": 35.16632089326092
+      "TotalDevices": 30056,
+      "Share": 35.1606186097658
     },
     {
       "ProductClass": "RE1200R4GC-V3",
       "Type": "AP",
-      "TotalDevices": 22682,
-      "Share": 26.43651367164736
+      "TotalDevices": 22591,
+      "Share": 26.427785966636254
     },
     {
       "ProductClass": "T3ATv2",
       "Type": "AP",
-      "TotalDevices": 18443,
-      "Share": 21.49583906384764
+      "TotalDevices": 18383,
+      "Share": 21.50511218736108
     },
     {
       "ProductClass": "ST-R4D",
       "Type": "AP",
-      "TotalDevices": 6388,
-      "Share": 7.44539499755239
+      "TotalDevices": 6370,
+      "Share": 7.45186121054725
     },
     {
       "ProductClass": "HG180Ev2",
       "Type": "AP",
-      "TotalDevices": 2992,
-      "Share": 3.487260775309448
+      "TotalDevices": 2984,
+      "Share": 3.490793383402354
     },
     {
       "ProductClass": "IGD",
       "Type": "AP",
-      "TotalDevices": 2594,
-      "Share": 3.0233804983799155
+      "TotalDevices": 2583,
+      "Share": 3.021688776584544
     },
     {
       "ProductClass": "SR120-A",
       "Type": "AP",
-      "TotalDevices": 1367,
-      "Share": 1.5932772325695237
+      "TotalDevices": 1361,
+      "Share": 1.5921480545611943
     },
     {
       "ProductClass": "BiPAC 3301DL-T",
       "Type": "AP",
-      "TotalDevices": 540,
-      "Share": 0.6293853003566516
+      "TotalDevices": 538,
+      "Share": 0.6293722655061885
     },
     {
       "ProductClass": "ZXHN H198A V3.0",
       "Type": "AP",
       "TotalDevices": 387,
-      "Share": 0.45105946525560037
+      "Share": 0.45272688987155185
     },
     {
       "ProductClass": "RN104R4GC-A3",
       "Type": "AP",
-      "TotalDevices": 217,
-      "Share": 0.2529196484766545
+      "TotalDevices": 213,
+      "Share": 0.24917526496806347
     },
     {
       "ProductClass": "QT3AT",
       "Type": "AP",
       "TotalDevices": 14,
-      "Share": 0.01631739667591319
+      "Share": 0.01637771694625769
     },
     {
       "ProductClass": "T3Av2",
       "Type": "AP",
       "TotalDevices": 2,
-      "Share": 0.0023310566679875986
+      "Share": 0.0023396738494653843
     }
   ],
   "top_pairings": [
@@ -454,869 +454,869 @@
       "HGW": "T626ProV2",
       "SubDevice": "T626ProV2",
       "Type": "as_mesh",
-      "Count": 99896,
-      "Percentage": 32.38739337507011
+      "Count": 100395,
+      "Percentage": 32.5358836168482
     },
     {
       "HGW": "T626Pro",
       "SubDevice": "T626Pro",
       "Type": "as_mesh",
-      "Count": 22117,
-      "Percentage": 7.170577193045023
+      "Count": 22085,
+      "Percentage": 7.1572786461287174
     },
     {
       "HGW": "T623L",
       "SubDevice": "A623",
       "Type": "routing_ont_mesh",
-      "Count": 16263,
-      "Percentage": 5.272645335736819
+      "Count": 16236,
+      "Percentage": 5.261742182410951
     },
     {
       "HGW": "T625LM",
       "SubDevice": "A625M",
       "Type": "routing_ont_mesh",
-      "Count": 15207,
-      "Percentage": 4.930278400082997
+      "Count": 15172,
+      "Percentage": 4.916922418793974
     },
     {
       "HGW": "T625Pro",
       "SubDevice": "A625M",
       "Type": "routing_ont_mesh",
-      "Count": 11572,
-      "Percentage": 3.7517710032064477
+      "Count": 11592,
+      "Percentage": 3.7567205825639167
     },
     {
       "HGW": "GN542VF",
       "SubDevice": "RN510",
       "Type": "routing_ont_mesh",
-      "Count": 9470,
-      "Percentage": 3.0702792430318926
+      "Count": 9450,
+      "Percentage": 3.062543953177106
     },
     {
       "HGW": "T626Pro",
       "SubDevice": "A625M",
       "Type": "routing_ont_mesh",
-      "Count": 9208,
-      "Percentage": 2.9853359313450545
+      "Count": 9177,
+      "Percentage": 2.974070461196434
     },
     {
       "HGW": "F6600P",
       "SubDevice": "ZXHN H3601P V9",
       "Type": "routing_ont_mesh",
-      "Count": 8743,
-      "Percentage": 2.8345777636565828
+      "Count": 8745,
+      "Percentage": 2.8340684519083377
     },
     {
       "HGW": "T623",
       "SubDevice": "A623",
       "Type": "routing_ont_mesh",
-      "Count": 6529,
-      "Percentage": 2.1167743587914707
+      "Count": 6516,
+      "Percentage": 2.1116969734287854
     },
     {
       "HGW": "T628",
       "SubDevice": "A662",
       "Type": "routing_ont_mesh",
-      "Count": 5440,
-      "Percentage": 1.7637084563984682
+      "Count": 5419,
+      "Percentage": 1.7561826118800776
     },
     {
       "HGW": "HG8122",
       "SubDevice": "WR6221-T",
       "Type": "2-box",
-      "Count": 5001,
-      "Percentage": 1.6213797776560186
+      "Count": 4988,
+      "Percentage": 1.6165046813171855
     },
     {
       "HGW": "F612C",
       "SubDevice": "WR6221-T",
       "Type": "2-box",
-      "Count": 4723,
-      "Percentage": 1.5312490881562437
+      "Count": 4706,
+      "Percentage": 1.5251144808096784
     },
     {
       "HGW": "HG8247H",
       "SubDevice": "WR6221-T",
       "Type": "2-box",
-      "Count": 4455,
-      "Percentage": 1.4443605097895547
+      "Count": 4435,
+      "Percentage": 1.4372891462794142
     },
     {
       "HGW": "F612C",
       "SubDevice": "RE1200R4GC-V3",
       "Type": "2-box",
-      "Count": 4121,
-      "Percentage": 1.3360739979445015
+      "Count": 4103,
+      "Percentage": 1.3296950095117106
     },
     {
       "HGW": "HG8247H",
       "SubDevice": "RE1200R4GC-V3",
       "Type": "2-box",
-      "Count": 3912,
-      "Percentage": 1.2683138752630163
+      "Count": 3894,
+      "Percentage": 1.26196255594409
     },
     {
       "HGW": "HG8247H",
       "SubDevice": "T3ATv2",
       "Type": "2-box",
-      "Count": 3236,
-      "Percentage": 1.049147162666442
+      "Count": 3225,
+      "Percentage": 1.0451538887826632
     },
     {
       "HGW": "H662GR",
       "SubDevice": "RE1200R4GC-V3",
       "Type": "2-box",
-      "Count": 3228,
-      "Percentage": 1.0465534737599735
+      "Count": 3214,
+      "Percentage": 1.0415890228054199
     },
     {
       "HGW": "H662GR",
       "SubDevice": "WR6221-T",
       "Type": "2-box",
-      "Count": 3120,
-      "Percentage": 1.011538673522651
+      "Count": 3108,
+      "Percentage": 1.0072366779338036
     },
     {
       "HGW": "HG8122",
       "SubDevice": "RE1200R4GC-V3",
       "Type": "2-box",
-      "Count": 2980,
-      "Percentage": 0.9661491176594551
+      "Count": 2971,
+      "Percentage": 0.9628378925808657
     },
     {
       "HGW": "T628L",
       "SubDevice": "A662",
       "Type": "routing_ont_mesh",
-      "Count": 2733,
-      "Percentage": 0.8860689726722453
+      "Count": 2729,
+      "Percentage": 0.8844108410815156
     },
     {
       "HGW": "F612C",
       "SubDevice": "T3ATv2",
       "Type": "2-box",
-      "Count": 2713,
-      "Percentage": 0.8795847504060743
+      "Count": 2702,
+      "Percentage": 0.8756607155010094
     },
     {
       "HGW": "GN2000-02GS-1VT",
       "SubDevice": "RE1200R4GC-V3",
       "Type": "2-box",
-      "Count": 2401,
-      "Percentage": 0.7784308830538094
+      "Count": 2395,
+      "Percentage": 0.7761685468634041
     },
     {
       "HGW": "GN2000-02GS-1VT",
       "SubDevice": "WR6221-T",
       "Type": "2-box",
-      "Count": 2349,
-      "Percentage": 0.7615719051617651
+      "Count": 2339,
+      "Percentage": 0.7580201382519842
     },
     {
       "HGW": "HT803G-UA",
       "SubDevice": "WR6221-T",
       "Type": "2-box",
-      "Count": 2075,
-      "Percentage": 0.6727380601152246
+      "Count": 2065,
+      "Percentage": 0.6692225675461083
     },
     {
       "HGW": "H662GR",
       "SubDevice": "T3ATv2",
       "Type": "2-box",
-      "Count": 2066,
-      "Percentage": 0.6698201600954478
+      "Count": 2056,
+      "Percentage": 0.666305859019273
     },
     {
       "HGW": "HG8122",
       "SubDevice": "T3ATv2",
       "Type": "2-box",
-      "Count": 1935,
-      "Percentage": 0.6273485042520287
+      "Count": 1930,
+      "Percentage": 0.6254719396435783
     },
     {
       "HGW": "AN5506-04-CG",
       "SubDevice": "WR6221-T",
       "Type": "2-box",
-      "Count": 1850,
-      "Percentage": 0.5997905596208027
+      "Count": 1841,
+      "Percentage": 0.5966289331004287
     },
     {
       "HGW": "T626ProV2",
       "SubDevice": "T626Pro",
       "Type": "routing_ont_mesh",
-      "Count": 1743,
-      "Percentage": 0.5650999704967887
+      "Count": 1754,
+      "Percentage": 0.5684340840076871
     },
     {
       "HGW": "HT803G-UA",
       "SubDevice": "T3ATv2",
       "Type": "2-box",
-      "Count": 1699,
-      "Percentage": 0.5508346815112128
+      "Count": 1696,
+      "Percentage": 0.5496375179458595
     },
     {
       "HGW": "T628",
       "SubDevice": "A6268",
       "Type": "routing_ont_mesh",
-      "Count": 1620,
-      "Percentage": 0.5252220035598381
+      "Count": 1618,
+      "Percentage": 0.5243593773799532
     },
     {
       "HGW": "T626Pro",
       "SubDevice": "T626ProV2",
       "Type": "routing_ont_mesh",
-      "Count": 1607,
-      "Percentage": 0.521007259086827
+      "Count": 1618,
+      "Percentage": 0.5243593773799532
     },
     {
       "HGW": "GN542VF",
       "SubDevice": "WR6221-T",
       "Type": "2-box",
-      "Count": 1437,
-      "Percentage": 0.46589136982437485
+      "Count": 1428,
+      "Percentage": 0.46278441959120714
     },
     {
       "HGW": "ST-244F",
       "SubDevice": "IGD",
       "Type": "2-box",
-      "Count": 1373,
-      "Percentage": 0.4451418585726281
+      "Count": 1366,
+      "Percentage": 0.44269153862856364
     },
     {
       "HGW": "GN2000-02GS-1VT",
       "SubDevice": "T3ATv2",
       "Type": "2-box",
-      "Count": 1329,
-      "Percentage": 0.4308765695870523
+      "Count": 1325,
+      "Percentage": 0.42940431089520265
     },
     {
       "HGW": "T628L",
       "SubDevice": "A6268",
       "Type": "routing_ont_mesh",
-      "Count": 1274,
-      "Percentage": 0.41304495835508254
+      "Count": 1268,
+      "Percentage": 0.4109318235585789
     },
     {
       "HGW": "AN5506-04-CG",
       "SubDevice": "RE1200R4GC-V3",
       "Type": "2-box",
-      "Count": 1182,
-      "Percentage": 0.38321753593069663
+      "Count": 1178,
+      "Percentage": 0.38176473829022545
     },
     {
       "HGW": "HG8247H",
       "SubDevice": "ST-R4D",
       "Type": "2-box",
-      "Count": 1145,
-      "Percentage": 0.3712217247382806
+      "Count": 1144,
+      "Percentage": 0.370746061633292
     },
     {
       "HGW": "T627Pro",
       "SubDevice": "T627Pro",
       "Type": "as_mesh",
-      "Count": 1141,
-      "Percentage": 0.3699248802850464
+      "Count": 1143,
+      "Percentage": 0.37042198290808803
     },
     {
       "HGW": "AN5506-04-CG",
       "SubDevice": "T3ATv2",
       "Type": "2-box",
-      "Count": 1007,
-      "Percentage": 0.3264805911017018
+      "Count": 1004,
+      "Percentage": 0.3253750401047422
     },
     {
       "HGW": "T626ProV2",
       "SubDevice": "A625M",
       "Type": "routing_ont_mesh",
-      "Count": 954,
-      "Percentage": 0.30929740209634904
+      "Count": 955,
+      "Percentage": 0.30949518256974984
     },
     {
       "HGW": "H662GR",
       "SubDevice": "ST-R4D",
       "Type": "2-box",
-      "Count": 951,
-      "Percentage": 0.3083247687564234
+      "Count": 946,
+      "Percentage": 0.3065784740429145
     },
     {
       "HGW": "GN542VF",
       "SubDevice": "RE1200R4GC-V3",
       "Type": "2-box",
-      "Count": 933,
-      "Percentage": 0.3024889687168697
+      "Count": 931,
+      "Percentage": 0.30171729316485557
     },
     {
       "HGW": "F612C",
       "SubDevice": "ST-R4D",
       "Type": "2-box",
-      "Count": 894,
-      "Percentage": 0.28984473529783655
+      "Count": 891,
+      "Percentage": 0.2887541441566986
     },
     {
       "HGW": "F668",
       "SubDevice": "RE1200R4GC-V3",
       "Type": "2-box",
-      "Count": 862,
-      "Percentage": 0.2794699796719632
+      "Count": 859,
+      "Percentage": 0.2783836249501729
     },
     {
       "HGW": "GN542VF",
       "SubDevice": "T3ATv2",
       "Type": "2-box",
-      "Count": 788,
-      "Percentage": 0.2554783572871311
-    },
-    {
-      "HGW": "T626ProV2",
-      "SubDevice": "T626ProV2",
-      "Type": "routing_ont_mesh",
-      "Count": 735,
-      "Percentage": 0.23829516828177835
-    },
-    {
-      "HGW": "HG8122",
-      "SubDevice": "ST-R4D",
-      "Type": "2-box",
-      "Count": 710,
-      "Percentage": 0.23018989044906482
-    },
-    {
-      "HGW": "T625Pro",
-      "SubDevice": "WR6221-T",
-      "Type": "2-box",
-      "Count": 690,
-      "Percentage": 0.22370566818289395
+      "Count": 784,
+      "Percentage": 0.25407772055987843
     },
     {
       "HGW": "T723",
       "SubDevice": "T723",
       "Type": "as_mesh",
-      "Count": 673,
-      "Percentage": 0.21819407925664874
+      "Count": 757,
+      "Percentage": 0.24532759497937237
+    },
+    {
+      "HGW": "T626ProV2",
+      "SubDevice": "T626ProV2",
+      "Type": "routing_ont_mesh",
+      "Count": 737,
+      "Percentage": 0.23884602047529388
+    },
+    {
+      "HGW": "HG8122",
+      "SubDevice": "ST-R4D",
+      "Type": "2-box",
+      "Count": 709,
+      "Percentage": 0.22977181616958392
+    },
+    {
+      "HGW": "T625Pro",
+      "SubDevice": "WR6221-T",
+      "Type": "2-box",
+      "Count": 687,
+      "Percentage": 0.22264208421509754
     },
     {
       "HGW": "ST-244FV2",
       "SubDevice": "IGD",
       "Type": "2-box",
-      "Count": 648,
-      "Percentage": 0.21008880142393524
+      "Count": 645,
+      "Percentage": 0.20903077775653264
     },
     {
       "HGW": "F668",
       "SubDevice": "WR6221-T",
       "Type": "2-box",
       "Count": 632,
-      "Percentage": 0.20490142361099853
+      "Percentage": 0.20481775432888158
     },
     {
       "HGW": "F668",
       "SubDevice": "T3ATv2",
       "Type": "2-box",
-      "Count": 627,
-      "Percentage": 0.20328036804445584
+      "Count": 624,
+      "Percentage": 0.20222512452725017
     },
     {
       "HGW": "T626ProV2",
       "SubDevice": "WR6221-T",
       "Type": "2-box",
-      "Count": 566,
-      "Percentage": 0.18350349013263476
+      "Count": 567,
+      "Percentage": 0.18375263719062634
     },
     {
       "HGW": "HG8122",
       "SubDevice": "HG180Ev2",
       "Type": "2-box",
-      "Count": 522,
-      "Percentage": 0.1692382011470589
+      "Count": 519,
+      "Percentage": 0.16819685838083787
     },
     {
       "HGW": "GN2000-02GS-1VT",
       "SubDevice": "ST-R4D",
       "Type": "2-box",
-      "Count": 518,
-      "Percentage": 0.16794135669382476
+      "Count": 516,
+      "Percentage": 0.1672246222052261
     },
     {
       "HGW": "F612C",
       "SubDevice": "ZXHN H3601P V9",
       "Type": "2-box",
       "Count": 482,
-      "Percentage": 0.15626975661471723
+      "Percentage": 0.1562059455482926
     },
     {
       "HGW": "ST-244F",
       "SubDevice": "WR6221-T",
       "Type": "2-box",
-      "Count": 478,
-      "Percentage": 0.15497291216148307
+      "Count": 476,
+      "Percentage": 0.15426147319706904
     },
     {
       "HGW": "HG8247H",
       "SubDevice": "HG180Ev2",
       "Type": "2-box",
       "Count": 466,
-      "Percentage": 0.15108237880178058
+      "Percentage": 0.15102068594502976
     },
     {
       "HGW": "HG8247H",
       "SubDevice": "ZXHN H3601P V9",
       "Type": "2-box",
-      "Count": 447,
-      "Percentage": 0.14492236764891828
+      "Count": 446,
+      "Percentage": 0.14453911144095125
     },
     {
       "HGW": "F612C",
       "SubDevice": "HG180Ev2",
       "Type": "2-box",
-      "Count": 441,
-      "Percentage": 0.14297710096906702
+      "Count": 439,
+      "Percentage": 0.14227056036452376
     },
     {
       "HGW": "T6825G",
       "SubDevice": "A6268",
       "Type": "routing_ont_mesh",
-      "Count": 439,
-      "Percentage": 0.14232867874244992
+      "Count": 436,
+      "Percentage": 0.14129832418891197
     },
     {
       "HGW": "H662GR",
       "SubDevice": "HG180Ev2",
       "Type": "2-box",
-      "Count": 434,
-      "Percentage": 0.1407076231759072
+      "Count": 433,
+      "Percentage": 0.1403260880133002
     },
     {
       "HGW": "AN5506-04-CG",
       "SubDevice": "ST-R4D",
       "Type": "2-box",
-      "Count": 419,
-      "Percentage": 0.1358444564762791
+      "Count": 418,
+      "Percentage": 0.13546490713524129
     },
     {
       "HGW": "HT803G-UA",
       "SubDevice": "ST-R4D",
       "Type": "2-box",
-      "Count": 416,
-      "Percentage": 0.13487182313635349
+      "Count": 414,
+      "Percentage": 0.1341685922344256
     },
     {
       "HGW": "F688",
       "SubDevice": "WR6221-T",
       "Type": "2-box",
-      "Count": 410,
-      "Percentage": 0.13292655645650223
-    },
-    {
-      "HGW": "HG8247W5-6T",
-      "SubDevice": "WR6221-T",
-      "Type": "2-box",
-      "Count": 390,
-      "Percentage": 0.12644233419033138
+      "Count": 408,
+      "Percentage": 0.13222411988320204
     },
     {
       "HGW": "T626Pro",
       "SubDevice": "T626Pro",
       "Type": "routing_ont_mesh",
-      "Count": 385,
-      "Percentage": 0.12482127862378867
+      "Count": 389,
+      "Percentage": 0.12606662410432742
+    },
+    {
+      "HGW": "HG8247W5-6T",
+      "SubDevice": "WR6221-T",
+      "Type": "2-box",
+      "Count": 387,
+      "Percentage": 0.1254184666539196
     },
     {
       "HGW": "T625Pro",
       "SubDevice": "T3ATv2",
       "Type": "2-box",
-      "Count": 385,
-      "Percentage": 0.12482127862378867
+      "Count": 383,
+      "Percentage": 0.12412215175310387
     },
     {
       "HGW": "T626Pro",
       "SubDevice": "WR6221-T",
       "Type": "2-box",
-      "Count": 382,
-      "Percentage": 0.12384864528386304
+      "Count": 380,
+      "Percentage": 0.12314991557749208
     },
     {
       "HGW": "T626ProV2",
       "SubDevice": "T3ATv2",
       "Type": "2-box",
       "Count": 373,
-      "Percentage": 0.12093074526408616
+      "Percentage": 0.1208813645010646
     },
     {
       "HGW": "T626ProV2",
       "SubDevice": "RE1200R4GC-V3",
       "Type": "2-box",
-      "Count": 356,
-      "Percentage": 0.11541915633784094
+      "Count": 353,
+      "Percentage": 0.11439978999698606
     },
     {
       "HGW": "F6620",
       "SubDevice": "ZXHN H3601P V9",
       "Type": "routing_ont_mesh",
       "Count": 348,
-      "Percentage": 0.11282546743137262
+      "Percentage": 0.11277939637096643
     },
     {
       "HGW": "T623L",
       "SubDevice": "WR6221-T",
       "Type": "2-box",
       "Count": 336,
-      "Percentage": 0.1089349340716701
+      "Percentage": 0.10889045166851932
     },
     {
       "HGW": "HG8122",
       "SubDevice": "ZXHN H3601P V9",
       "Type": "2-box",
-      "Count": 333,
-      "Percentage": 0.10796230073174448
+      "Count": 332,
+      "Percentage": 0.10759413676770362
     },
     {
       "HGW": "T625Pro",
       "SubDevice": "RE1200R4GC-V3",
       "Type": "2-box",
-      "Count": 329,
-      "Percentage": 0.10666545627851032
+      "Count": 328,
+      "Percentage": 0.10629782186688791
     },
     {
       "HGW": "AN5506-04-CG",
       "SubDevice": "ZXHN H3601P V9",
       "Type": "2-box",
-      "Count": 312,
-      "Percentage": 0.1011538673522651
+      "Count": 310,
+      "Percentage": 0.10046440481321724
     },
     {
       "HGW": "F668",
       "SubDevice": "ST-R4D",
       "Type": "2-box",
       "Count": 308,
-      "Percentage": 0.09985702289903094
+      "Percentage": 0.09981624736280936
     },
     {
       "HGW": "HT803G-UA",
       "SubDevice": "RE1200R4GC-V3",
       "Type": "2-box",
-      "Count": 306,
-      "Percentage": 0.09920860067241385
+      "Count": 305,
+      "Percentage": 0.0988440111871976
     },
     {
       "HGW": "T628",
       "SubDevice": "WR6221-T",
       "Type": "2-box",
       "Count": 298,
-      "Percentage": 0.09661491176594551
+      "Percentage": 0.0965754601107701
     },
     {
       "HGW": "GN2000-02GS-1VT",
       "SubDevice": "HG180Ev2",
       "Type": "2-box",
       "Count": 295,
-      "Percentage": 0.09564227842601988
+      "Percentage": 0.09560322393515833
     },
     {
       "HGW": "ST-244F",
       "SubDevice": "T3ATv2",
       "Type": "2-box",
-      "Count": 292,
-      "Percentage": 0.09466964508609425
+      "Count": 291,
+      "Percentage": 0.09430690903434262
     },
     {
       "HGW": "F688",
       "SubDevice": "RE1200R4GC-V3",
       "Type": "2-box",
-      "Count": 287,
-      "Percentage": 0.09304858951955154
+      "Count": 286,
+      "Percentage": 0.092686515408323
     },
     {
       "HGW": "HT803G-UA",
       "SubDevice": "HG180Ev2",
       "Type": "2-box",
-      "Count": 273,
-      "Percentage": 0.08850963393323197
-    },
-    {
-      "HGW": "H662GR",
-      "SubDevice": "ZXHN H3601P V9",
-      "Type": "2-box",
-      "Count": 266,
-      "Percentage": 0.08624015614007216
+      "Count": 272,
+      "Percentage": 0.08814941325546802
     },
     {
       "HGW": "T626Pro",
       "SubDevice": "A626M",
       "Type": "routing_ont_mesh",
       "Count": 265,
-      "Percentage": 0.08591594502676363
+      "Percentage": 0.08588086217904053
+    },
+    {
+      "HGW": "H662GR",
+      "SubDevice": "ZXHN H3601P V9",
+      "Type": "2-box",
+      "Count": 264,
+      "Percentage": 0.0855567834538366
     },
     {
       "HGW": "T623L",
       "SubDevice": "RE1200R4GC-V3",
       "Type": "2-box",
-      "Count": 264,
-      "Percentage": 0.08559173391345508
-    },
-    {
-      "HGW": "HG8247W5-6T",
-      "SubDevice": "RE1200R4GC-V3",
-      "Type": "2-box",
-      "Count": 260,
-      "Percentage": 0.08429488946022091
+      "Count": 263,
+      "Percentage": 0.08523270472863269
     },
     {
       "HGW": "T623",
       "SubDevice": "WR6221-T",
       "Type": "2-box",
       "Count": 256,
-      "Percentage": 0.08299804500698675
+      "Percentage": 0.08296415365220519
     },
     {
       "HGW": "T627Pro",
       "SubDevice": "T626ProV2",
       "Type": "routing_ont_mesh",
-      "Count": 255,
-      "Percentage": 0.08267383389367822
+      "Count": 256,
+      "Percentage": 0.08296415365220519
     },
     {
       "HGW": "T626ProV2",
       "SubDevice": "T627Pro",
       "Type": "routing_ont_mesh",
-      "Count": 254,
-      "Percentage": 0.08234962278036967
+      "Count": 256,
+      "Percentage": 0.08296415365220519
+    },
+    {
+      "HGW": "HG8247W5-6T",
+      "SubDevice": "RE1200R4GC-V3",
+      "Type": "2-box",
+      "Count": 253,
+      "Percentage": 0.08199191747659342
     },
     {
       "HGW": "F688",
       "SubDevice": "T3ATv2",
       "Type": "2-box",
       "Count": 249,
-      "Percentage": 0.08072856721382696
+      "Percentage": 0.08069560257577771
     },
     {
       "HGW": "T626Pro",
       "SubDevice": "T3ATv2",
       "Type": "2-box",
       "Count": 241,
-      "Percentage": 0.07813487830735862
+      "Percentage": 0.0781029727741463
     },
     {
       "HGW": "T623L",
       "SubDevice": "T3ATv2",
       "Type": "2-box",
       "Count": 231,
-      "Percentage": 0.0748927671742732
+      "Percentage": 0.07486218552210702
     },
     {
       "HGW": "HG8247W5-6T",
       "SubDevice": "T3ATv2",
       "Type": "2-box",
-      "Count": 227,
-      "Percentage": 0.07359592272103903
+      "Count": 226,
+      "Percentage": 0.0732417918960874
     },
     {
       "HGW": "T626Pro",
       "SubDevice": "RE1200R4GC-V3",
       "Type": "2-box",
       "Count": 211,
-      "Percentage": 0.06840854490810236
+      "Percentage": 0.06838061101802849
     },
     {
       "HGW": "F612C",
       "SubDevice": "SR120-A",
       "Type": "2-box",
       "Count": 193,
-      "Percentage": 0.06257274486854861
+      "Percentage": 0.06254719396435782
     },
     {
       "HGW": "T623",
       "SubDevice": "T3ATv2",
       "Type": "2-box",
       "Count": 192,
-      "Percentage": 0.06224853375524006
+      "Percentage": 0.062223115239153894
     },
     {
       "HGW": "T623",
       "SubDevice": "RE1200R4GC-V3",
       "Type": "2-box",
-      "Count": 190,
-      "Percentage": 0.06160011152862298
+      "Count": 189,
+      "Percentage": 0.06125087906354212
     },
     {
       "HGW": "GN542VF",
       "SubDevice": "ST-R4D",
       "Type": "2-box",
       "Count": 187,
-      "Percentage": 0.060627478188697355
+      "Percentage": 0.060602721613134264
     },
     {
       "HGW": "HG8247H",
       "SubDevice": "SR120-A",
       "Type": "2-box",
-      "Count": 185,
-      "Percentage": 0.05997905596208027
+      "Count": 184,
+      "Percentage": 0.05963048543752249
     }
   ],
   "fttr_leads_profile": [
     {
       "HGW": "T626ProV2",
-      "HouseholdCount": 4554,
-      "Share": 38.70145321662276
+      "HouseholdCount": 4595,
+      "Share": 38.91759125942237
     },
     {
       "HGW": "T626Pro",
-      "HouseholdCount": 1143,
-      "Share": 9.713605846859863
+      "HouseholdCount": 1146,
+      "Share": 9.706106546963666
     },
     {
       "HGW": "T625Pro",
-      "HouseholdCount": 1052,
-      "Share": 8.940256649953259
+      "HouseholdCount": 1055,
+      "Share": 8.935377318539848
     },
     {
       "HGW": "GN542VF",
-      "HouseholdCount": 622,
-      "Share": 5.28596923599898
+      "HouseholdCount": 618,
+      "Share": 5.23418311171339
     },
     {
       "HGW": "T628",
-      "HouseholdCount": 582,
-      "Share": 4.946035523073001
+      "HouseholdCount": 581,
+      "Share": 4.920809689167442
     },
     {
       "HGW": "T623L",
       "HouseholdCount": 482,
-      "Share": 4.096201240758052
+      "Share": 4.082324045058017
     },
     {
       "HGW": "T625LM",
       "HouseholdCount": 468,
-      "Share": 3.9772244412339592
+      "Share": 3.9637503176081985
     },
     {
       "HGW": "T623",
-      "HouseholdCount": 380,
-      "Share": 3.2293702727968046
+      "HouseholdCount": 379,
+      "Share": 3.209960193105785
     },
     {
       "HGW": "F612C",
       "HouseholdCount": 354,
-      "Share": 3.0084133593949183
+      "Share": 2.9982213940882527
     },
     {
       "HGW": "HG8247H",
-      "HouseholdCount": 340,
-      "Share": 2.889436559870825
+      "HouseholdCount": 339,
+      "Share": 2.8711781146777335
     },
     {
       "HGW": "HG8122",
       "HouseholdCount": 253,
-      "Share": 2.15008073425682
+      "Share": 2.1427966460574233
     },
     {
       "HGW": "AN5506-04-CG",
-      "HouseholdCount": 236,
-      "Share": 2.0056089062632787
+      "HouseholdCount": 234,
+      "Share": 1.9818751588040993
     },
     {
       "HGW": "F6600P",
-      "HouseholdCount": 224,
-      "Share": 1.9036287923854849
+      "HouseholdCount": 225,
+      "Share": 1.9056491911577877
     },
     {
       "HGW": "T628L",
-      "HouseholdCount": 215,
-      "Share": 1.8271437069771395
+      "HouseholdCount": 214,
+      "Share": 1.8124841195900736
     },
     {
       "HGW": "H662GR",
-      "HouseholdCount": 208,
-      "Share": 1.7676553072150931
+      "HouseholdCount": 206,
+      "Share": 1.7447277039044635
     },
     {
       "HGW": "T627Pro",
       "HouseholdCount": 116,
-      "Share": 0.9858077674853404
+      "Share": 0.9824680274413484
     },
     {
       "HGW": "GN2000-02GS-1VT",
       "HouseholdCount": 88,
-      "Share": 0.7478541684371547
+      "Share": 0.7453205725417126
     },
     {
       "HGW": "T6825G",
-      "HouseholdCount": 83,
-      "Share": 0.7053624543214073
+      "HouseholdCount": 82,
+      "Share": 0.6945032607775048
     },
     {
       "HGW": "ST-244F",
       "HouseholdCount": 81,
-      "Share": 0.6883657686751083
+      "Share": 0.6860337088168036
     },
     {
       "HGW": "F668",
       "HouseholdCount": 69,
-      "Share": 0.5863856547973145
+      "Share": 0.5843990852883882
     },
     {
       "HGW": "T723",
-      "HouseholdCount": 54,
-      "Share": 0.45891051245007225
+      "HouseholdCount": 59,
+      "Share": 0.4997035656813755
     },
     {
       "HGW": "F688",
       "HouseholdCount": 45,
-      "Share": 0.38242542704172683
+      "Share": 0.38112983823155755
     },
     {
       "HGW": "ST-244FV2",
       "HouseholdCount": 27,
-      "Share": 0.22945525622503612
+      "Share": 0.22867790293893453
     },
     {
       "HGW": "HG8247W5-6T",
       "HouseholdCount": 27,
-      "Share": 0.22945525622503612
+      "Share": 0.22867790293893453
     },
     {
       "HGW": "HT803G-UA",
       "HouseholdCount": 15,
-      "Share": 0.12747514234724228
+      "Share": 0.12704327941051918
     },
     {
       "HGW": "HG6249A",
       "HouseholdCount": 10,
-      "Share": 0.08498342823149486
+      "Share": 0.08469551960701278
     },
     {
       "HGW": "F6620",
       "HouseholdCount": 9,
-      "Share": 0.07648508540834538
+      "Share": 0.07622596764631151
     },
     {
       "HGW": "F6600R",
       "HouseholdCount": 8,
-      "Share": 0.06798674258519588
+      "Share": 0.06775641568561024
     },
     {
       "HGW": "T7281",
       "HouseholdCount": 7,
-      "Share": 0.0594883997620464
+      "Share": 0.059286863724908954
     },
     {
       "HGW": "HG6145F4",
       "HouseholdCount": 7,
-      "Share": 0.0594883997620464
+      "Share": 0.059286863724908954
     },
     {
       "HGW": "GN2000-04GS-2VT",
       "HouseholdCount": 5,
-      "Share": 0.04249171411574743
+      "Share": 0.04234775980350639
     },
     {
       "HGW": "HG8247W5",
       "HouseholdCount": 2,
-      "Share": 0.01699668564629897
+      "Share": 0.01693910392140256
     },
     {
       "HGW": "A625M",
       "HouseholdCount": 1,
-      "Share": 0.008498342823149485
+      "Share": 0.00846955196070128
     }
   ],
-  "generated_at": "301126"
+  "generated_at": "061226"
 }
