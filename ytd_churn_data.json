@@ -7,9 +7,9 @@
     "suspended_due_count": 83082,
     "suspended_due_pct": 2.66,
     "suspended_breakdown": {
+        "Soft Suspend": 21605,
         "Temp OverDue": 51212,
         "Pre Suspend": 3538,
-        "Soft Suspend": 21605,
         "Suspend by Customer": 6690,
         "Bill Return": 37
     },
