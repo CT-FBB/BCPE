@@ -3072,7 +3072,7 @@
     },
     {
       "ProductClass": "ZLT S200 PRO",
-      "Type": "Unknown",
+      "Type": "FWA",
       "TotalDevices": 3,
       "VersionCount": 1,
       "Share": 7.752050158865347e-05,
@@ -3119,7 +3119,7 @@
     },
     {
       "ProductClass": "AV1304",
-      "Type": "Unknown",
+      "Type": "HGW",
       "TotalDevices": 1,
       "VersionCount": 1,
       "Share": 2.5840167196217825e-05,
@@ -3357,7 +3357,7 @@
     },
     {
       "ProductClass": "X25 PRO-PLUS",
-      "Type": "Unknown",
+      "Type": "FWA",
       "TotalDevices": 1,
       "VersionCount": 1,
       "Share": 2.5840167196217825e-05,
@@ -3593,7 +3593,7 @@
       "ProductClass": "AV1304",
       "SoftwareVersion": "V2.2.1",
       "TotalDevices": 1,
-      "Type": "Unknown"
+      "Type": "HGW"
     },
     {
       "ProductClass": "Air6",
@@ -5297,13 +5297,13 @@
       "ProductClass": "X25 PRO-PLUS",
       "SoftwareVersion": "1.24.7",
       "TotalDevices": 1,
-      "Type": "Unknown"
+      "Type": "FWA"
     },
     {
       "ProductClass": "ZLT S200 PRO",
       "SoftwareVersion": "20.6.7",
       "TotalDevices": 3,
-      "Type": "Unknown"
+      "Type": "FWA"
     },
     {
       "ProductClass": "ZXHN H198A V3.0",
@@ -5416,6 +5416,7 @@
             if (t === "Mesh") return `<span style="background: rgba(139,92,246,0.18); color: #c084fc; border: 1px solid rgba(139,92,246,0.4); padding: 2px 8px; border-radius: 6px; font-weight: 600; font-size: 0.78rem;">📡 Mesh</span>`;
             if (t === "AP") return `<span style="background: rgba(236,72,153,0.18); color: #f472b6; border: 1px solid rgba(236,72,153,0.4); padding: 2px 8px; border-radius: 6px; font-weight: 600; font-size: 0.78rem;">📶 AP</span>`;
             if (t === "DSL") return `<span style="background: rgba(100,116,139,0.18); color: #94a3b8; border: 1px solid rgba(100,116,139,0.4); padding: 2px 8px; border-radius: 6px; font-weight: 600; font-size: 0.78rem;">☎️ DSL</span>`;
+            if (t === "FWA") return `<span style="background: rgba(249,115,22,0.18); color: #fb923c; border: 1px solid rgba(249,115,22,0.45); padding: 2px 8px; border-radius: 6px; font-weight: 700; font-size: 0.78rem;">🛰️ FWA</span>`;
             return `<span style="color: var(--text-secondary);">${t}</span>`;
         }
 
@@ -5431,7 +5432,7 @@
             const filter = document.getElementById("typeFilter");
             filter.innerHTML = '<option value="ALL">All Types (' + fmt(totalAll) + ')</option>';
 
-            const priority = ["HGW", "Type 1", "Type 5", "Mesh", "AP", "DSL"];
+            const priority = ["HGW", "Type 1", "Type 5", "Mesh", "AP", "DSL", "FWA"];
             const sortedTypes = Object.keys(typeCounts).sort((a, b) => {
                 let ia = priority.indexOf(a);
                 let ib = priority.indexOf(b);
@@ -5465,7 +5466,8 @@
                     "Type 5": "🔌",
                     "Mesh": "📡",
                     "AP": "📶",
-                    "DSL": "☎️"
+                    "DSL": "☎️",
+                    "FWA": "🛰️"
                 };
 
                 sortedTypes.forEach(t => {
