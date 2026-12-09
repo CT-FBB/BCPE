@@ -1,20 +1,20 @@
 {
   "kpi": {
-    "latest_date": "2026-11-30",
+    "latest_date": "2026-12-07",
     "baseline_date": "2025-12-29",
-    "latest_total": 3441924,
+    "latest_total": 3451033,
     "baseline_total": 3321991,
-    "net_growth_total": 119933,
-    "pct_growth_total": 3.61,
-    "latest_ftth": 3409541,
+    "net_growth_total": 129042,
+    "pct_growth_total": 3.88,
+    "latest_ftth": 3418717,
     "baseline_ftth": 3284469,
-    "net_growth_ftth": 125072,
-    "pct_growth_ftth": 3.81,
-    "latest_fttb": 32383,
+    "net_growth_ftth": 134248,
+    "pct_growth_ftth": 4.09,
+    "latest_fttb": 32316,
     "baseline_fttb": 37522,
-    "net_growth_fttb": -5139,
-    "pct_growth_fttb": -13.7,
-    "total_checkpoints": 31
+    "net_growth_fttb": -5206,
+    "pct_growth_fttb": -13.87,
+    "total_checkpoints": 32
   },
   "timeline": [
     {
@@ -755,20 +755,20 @@
       "delta_ftth": 3479,
       "delta_fttb": -102,
       "by_region": {
-        "BMA": 1980694,
-        "Central": 735179,
-        "North": 556889,
-        "Northeast": 897986,
-        "South": 394993,
-        "Other": 2150
+        "BMA": 1508905,
+        "Central": 558798,
+        "North": 422404,
+        "Northeast": 681399,
+        "South": 299982,
+        "Other": 1697
       },
       "top_speeds": {
-        "FIBERHOME_500_500": 1930531,
-        "FIBERHOME_200_200": 868158,
-        "FIBERHOME_300_300": 836385,
-        "FIBERHOME_1G_500": 385254,
-        "FIBERHOME_1G_200": 235198,
-        "FIBERHOME_1G_1G": 118975
+        "FIBERHOME_500_500": 1465189,
+        "FIBERHOME_200_200": 658243,
+        "FIBERHOME_300_300": 634291,
+        "FIBERHOME_1G_500": 292122,
+        "FIBERHOME_1G_200": 178422,
+        "FIBERHOME_1G_1G": 90160
       }
     },
     {
@@ -821,6 +821,32 @@
         "FIBERHOME_1G_500": 291430,
         "FIBERHOME_1G_200": 176973,
         "FIBERHOME_1G_1G": 90297
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "total_active": 3451033,
+      "ftth": 3418717,
+      "fttb": 32316,
+      "fttb_estimated": false,
+      "delta_total": 9109,
+      "delta_ftth": 9176,
+      "delta_fttb": -67,
+      "by_region": {
+        "BMA": 1513469,
+        "Central": 560246,
+        "North": 423500,
+        "Northeast": 680137,
+        "South": 301680,
+        "Other": 1714
+      },
+      "top_speeds": {
+        "FIBERHOME_500_500": 1483187,
+        "FIBERHOME_200_200": 654822,
+        "FIBERHOME_300_300": 631403,
+        "FIBERHOME_1G_500": 291204,
+        "FIBERHOME_1G_200": 176111,
+        "FIBERHOME_1G_1G": 90282
       }
     }
   ]
